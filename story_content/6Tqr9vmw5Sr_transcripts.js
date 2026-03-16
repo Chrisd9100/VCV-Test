@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":0,"text":"Ms. Meredith Black is a 40-year-old female Veteran."},{"start":3441,"text":"She called the VA Health Connect"},{"start":5042,"text":"clinical contact center to seek help for headaches."},{"start":8276,"text":"The MSA scheduled a Virtual Care Visit for her to further discuss her symptoms"},{"start":12425,"text":"with a medical provider."},{"start":14124,"text":"You will play the role of Dr. Thomas, a medical provider,"},{"start":17233,"text":"who calls Ms. Black to discuss her symptoms."},{"start":20132,"text":"According to her medical record,"},{"start":21733,"text":"she has a history of being treated for military sexual trauma."},{"start":25520,"text":"Dr. Thomas has already verified the caller’s personal information."},{"start":29749,"text":"Let’s begin the call now!"}]}]};
+    window.globalLoadJsAsset('story_content/6Tqr9vmw5Sr_transcripts.js', JSON.stringify(data));
+})();

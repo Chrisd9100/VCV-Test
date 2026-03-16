@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":0,"text":"This answer does not demonstrate that you are being empathetic"},{"start":2897,"text":"to their situation or picking up they may need more help."},{"start":6257,"text":"The C-SSRS"},{"start":7870,"text":"resulted in a positive screen"},{"start":9596,"text":"and you should begin conducting the Comprehensive Suicide Risk Evaluation,"},{"start":13225,"text":"or CSRE."},{"start":15337,"text":"The Veterans Crisis Line, or VCL,"},{"start":18185,"text":"should only be used as a last resort"},{"start":20328,"text":"or if the patient requests a transfer there."},{"start":22902,"text":"The VCL is not for crisis clinical care."}]}]};
+    window.globalLoadJsAsset('story_content/6IijviN0Hnc_transcripts.js', JSON.stringify(data));
+})();

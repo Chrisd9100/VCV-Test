@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":0,"text":"Mr. Sam Thompson, a 30-year-old male Veteran,"},{"start":3181,"text":"recently went through a difficult divorce."},{"start":5445,"text":"He called the VA Health Connect clinical contact center"},{"start":8636,"text":" to seek help for pain symptoms."},{"start":10760,"text":"The medical support assistant, or MSA,"},{"start":13509,"text":"has scheduled a virtual care visit for him to further discuss his symptoms"},{"start":17087,"text":"with a medical provider."},{"start":18956,"text":"In this example, you will play the role of Rebecca,"},{"start":21901,"text":"a nurse practitioner"},{"start":23090,"text":"who will call Mr. Thompson back to discuss his concerns during the visit."},{"start":27492,"text":"Rebecca has already verified the caller’s personal information."},{"start":31516,"text":"Let’s begin the call now!"}]}]};
+    window.globalLoadJsAsset('story_content/65S2PQgbU8M_transcripts.js', JSON.stringify(data));
+})();
